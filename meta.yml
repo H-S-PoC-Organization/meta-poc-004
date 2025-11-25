@@ -1,3 +1,6 @@
-﻿name: meta-poc-004
-version: 0.1
-deps: []
+﻿required_when:
+forbidden_when:
+requires: []
+conflicts:
+provides:
+replaces:
