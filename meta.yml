@@ -1,6 +1,6 @@
-﻿required_when:
+required_when:
 forbidden_when:
-requires: []
+requires:
 conflicts:
 provides:
 replaces:
